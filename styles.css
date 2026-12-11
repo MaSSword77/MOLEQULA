@@ -413,20 +413,18 @@ button {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 0 4vw;
-  transform: translateY(-16%);
-  -webkit-mask-image: radial-gradient(ellipse 20% 34% at 50% 62%, transparent 0%, rgba(0, 0, 0, 0.2) 55%, #000 100%);
-  mask-image: radial-gradient(ellipse 20% 34% at 50% 62%, transparent 0%, rgba(0, 0, 0, 0.2) 55%, #000 100%);
+  padding: 0 9vw;
+  transform: translateY(-7%);
 }
 
 .type-row {
   display: block;
-  font-size: clamp(64px, 13vw, 200px);
+  font-size: clamp(48px, 8vw, 122px);
   font-weight: 100;
-  line-height: 0.92;
-  letter-spacing: 0.03em;
+  line-height: 0.96;
+  letter-spacing: 0.015em;
   text-transform: uppercase;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0.34) 100%);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.56) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -435,11 +433,13 @@ button {
 
 .type-left {
   text-align: left;
+  transform: translateX(5.5vw);
 }
 
 .type-right {
   text-align: right;
-  margin-top: 0.06em;
+  margin-top: 0.14em;
+  transform: translateX(-11.5vw);
 }
 
 .obj {
@@ -454,12 +454,12 @@ button {
 }
 
 .obj-img {
-  width: min(740px, 68vw);
-  max-height: 78svh;
+  width: min(680px, 60vw);
+  max-height: 76svh;
   object-fit: contain;
   -webkit-mask-image: radial-gradient(ellipse 68% 68% at 50% 50%, #000 48%, transparent 98%);
   mask-image: radial-gradient(ellipse 68% 68% at 50% 50%, #000 48%, transparent 98%);
-  transform: translateY(8%);
+  transform: translateY(2%);
 }
 
 .stage-ui {
@@ -1231,7 +1231,7 @@ button {
   line-height: 0.9;
   letter-spacing: 0.03em;
   text-transform: uppercase;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.24) 100%);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.42) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
